@@ -1,0 +1,14 @@
+/home/sashok27/Sashok_Osnova/Testim_Visual/codes/c#/first_code/sravnenie/bin/Debug/net8.0/bobr_game
+/home/sashok27/Sashok_Osnova/Testim_Visual/codes/c#/first_code/sravnenie/bin/Debug/net8.0/bobr_game.deps.json
+/home/sashok27/Sashok_Osnova/Testim_Visual/codes/c#/first_code/sravnenie/bin/Debug/net8.0/bobr_game.runtimeconfig.json
+/home/sashok27/Sashok_Osnova/Testim_Visual/codes/c#/first_code/sravnenie/bin/Debug/net8.0/bobr_game.dll
+/home/sashok27/Sashok_Osnova/Testim_Visual/codes/c#/first_code/sravnenie/bin/Debug/net8.0/bobr_game.pdb
+/home/sashok27/Sashok_Osnova/Testim_Visual/codes/c#/first_code/sravnenie/obj/Debug/net8.0/bobr_game.GeneratedMSBuildEditorConfig.editorconfig
+/home/sashok27/Sashok_Osnova/Testim_Visual/codes/c#/first_code/sravnenie/obj/Debug/net8.0/bobr_game.AssemblyInfoInputs.cache
+/home/sashok27/Sashok_Osnova/Testim_Visual/codes/c#/first_code/sravnenie/obj/Debug/net8.0/bobr_game.AssemblyInfo.cs
+/home/sashok27/Sashok_Osnova/Testim_Visual/codes/c#/first_code/sravnenie/obj/Debug/net8.0/bobr_game.csproj.CoreCompileInputs.cache
+/home/sashok27/Sashok_Osnova/Testim_Visual/codes/c#/first_code/sravnenie/obj/Debug/net8.0/bobr_game.dll
+/home/sashok27/Sashok_Osnova/Testim_Visual/codes/c#/first_code/sravnenie/obj/Debug/net8.0/refint/bobr_game.dll
+/home/sashok27/Sashok_Osnova/Testim_Visual/codes/c#/first_code/sravnenie/obj/Debug/net8.0/bobr_game.pdb
+/home/sashok27/Sashok_Osnova/Testim_Visual/codes/c#/first_code/sravnenie/obj/Debug/net8.0/bobr_game.genruntimeconfig.cache
+/home/sashok27/Sashok_Osnova/Testim_Visual/codes/c#/first_code/sravnenie/obj/Debug/net8.0/ref/bobr_game.dll
